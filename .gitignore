@@ -1,0 +1,14 @@
+# Build artifacts & compiled binaries
+*.exe
+*.dll
+*.pdb
+*.obj
+assets/*.ico
+
+# User & IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+settings.json
